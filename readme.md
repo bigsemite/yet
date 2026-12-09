@@ -2,6 +2,8 @@
 
 YET Transformers is a project exploring modified Transformer architectures and implementations for translating English to Yoruba and vice versa. This folder contains the project’s Transformer code and supporting materials, providing a place to examine the changes, understand how the models are structured, and experiment with their behavior.
 
+[https://yet.setitonline.com](Test Online here)
+
 ## Dataset
 To train the model for English to Yoruba translation, use [Yoruba5.txt](Yoruba5.txt)  Dataset
 To train the model for Yoruba to. English translation, use [Yor_Eng.txt](Yor_Eng.txt) Dataset
